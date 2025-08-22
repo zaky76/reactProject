@@ -1,11 +1,12 @@
 import './App.css'
+import { Root } from './components/Root'
 
 function App() {
 
   return (
     <>
       <div>
-        <h1 className='bg-red-200'>Hi! I'm Zaky</h1>
+         <Root />
       </div>  
     </>
   )

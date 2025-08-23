@@ -17,16 +17,14 @@ export const Navbar = () => {
                     React Practice
                 </h3>
                 {/* Mobile Menu Button */}
-                <div>
+                <div className="md:hidden">
                     <button onClick={toggleMenu}>
                         {
                             isOpen ? <IoClose /> : <FaBars />
                         }
-                        
-
-                        
                     </button>
                 </div>
+
                 <ul className="flex space-x-4 md:space-x-6">
                     <li>Home</li>
                     <li>Products</li>
